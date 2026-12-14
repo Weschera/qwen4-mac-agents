@@ -1,0 +1,108 @@
+{
+  "studio_history": {
+    "7.7": {
+      "agent_s": 30.506694187992252,
+      "agent_inputs": 11364,
+      "agent_reused": 4096,
+      "agent_pass": 24
+    },
+    "7.8E": {
+      "agent_s": 11.19067252142122,
+      "agent_inputs": 11364,
+      "agent_reused": 7680,
+      "agent_pass": 24
+    },
+    "7.9": {
+      "agent_s": 9.773467062448617,
+      "agent_inputs": 11364,
+      "agent_reused": 8257,
+      "agent_pass": 24
+    }
+  },
+  "studio_rematch": {
+    "mlx-exl3": [
+      {
+        "peak_GiB": 18.47622911632061,
+        "agent_s": 9.781035874970257,
+        "agent_inputs": 11364,
+        "agent_reused": 8257,
+        "agent_pass": 24,
+        "other_strict_misses": [
+          "off_logic",
+          "off_python"
+        ]
+      },
+      {
+        "peak_GiB": 18.301439687609673,
+        "agent_s": 9.765898249926977,
+        "agent_inputs": 11364,
+        "agent_reused": 8257,
+        "agent_pass": 24,
+        "other_strict_misses": [
+          "off_logic",
+          "off_python"
+        ]
+      }
+    ],
+    "oMLX": [
+      {
+        "peak_GiB": 36.962573885917664,
+        "agent_s": 7.822401417070068,
+        "agent_inputs": 11220,
+        "agent_reused": 8017,
+        "agent_pass": 24,
+        "other_strict_misses": [
+          "records",
+          "off_logic",
+          "off_python"
+        ]
+      },
+      {
+        "peak_GiB": 37.006214022636414,
+        "agent_s": 7.787237124983221,
+        "agent_inputs": 11220,
+        "agent_reused": 8017,
+        "agent_pass": 24,
+        "other_strict_misses": [
+          "records",
+          "off_logic",
+          "off_python"
+        ]
+      }
+    ],
+    "MLX-Serve": [
+      {
+        "peak_GiB": 37.10740026086569,
+        "agent_s": 9.441999375005253,
+        "agent_inputs": 11748,
+        "agent_reused": 4025,
+        "agent_pass": 24,
+        "other_strict_misses": [
+          "records",
+          "off_logic",
+          "off_python"
+        ]
+      },
+      {
+        "peak_GiB": 37.21408971399069,
+        "agent_s": 9.106583083979785,
+        "agent_inputs": 11748,
+        "agent_reused": 4516,
+        "agent_pass": 24,
+        "other_strict_misses": [
+          "records",
+          "off_logic",
+          "off_python"
+        ]
+      }
+    ]
+  },
+  "mini_separate_run": {
+    "wall": 33.417471875000004,
+    "counts": [
+      12,
+      12
+    ],
+    "expected": 24
+  }
+}
